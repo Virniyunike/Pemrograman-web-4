@@ -1,0 +1,111 @@
+/* Pengaturan Dasar Halaman */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FFF0F5; /* Warna latar belakang pink sangat muda (Lavender Blush) */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Kontainer utama untuk membungkus konten */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px; /* Sudut lebih membulat */
+    box-shadow: 0 5px 20px rgba(255, 105, 180, 0.2); /* Bayangan halus dengan warna pink */
+}
+
+/* Judul Utama */
+.main-title {
+    text-align: center;
+    color: #C71585; /* Warna pink tua (Medium Violet Red) */
+    margin-bottom: 25px;
+    font-weight: 600;
+    letter-spacing: 1px; /* Jarak antar huruf sedikit lebih lebar */
+}
+
+/* ===== STYLING MENU NAVIGASI ===== */
+.navbar {
+    background-color: #DB7093; /* Warna pink medium (Pale Violet Red) */
+    border-radius: 8px;
+    padding: 0;
+}
+
+.navbar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex; /* Menggunakan flexbox untuk menu horizontal */
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a {
+    display: block;
+    padding: 14px 18px;
+    color: #ffffff; /* Teks warna putih */
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease; /* Transisi halus */
+}
+
+/* Efek saat kursor di atas menu */
+.navbar ul li a:hover {
+    background-color: #C71585; /* Warna pink lebih tua saat di-hover */
+}
+
+/* ===== STYLING DROPDOWN MENU ===== */
+.navbar ul ul {
+    display: none; /* Sembunyikan dropdown */
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background-color: #444444; /* Dropdown warna abu-abu gelap agar kontras */
+    border-radius: 0 0 8px 8px;
+    min-width: 200px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+/* Menampilkan dropdown saat di-hover */
+.navbar ul li:hover > ul {
+    display: block;
+}
+
+.navbar ul ul li {
+    width: 100%;
+}
+
+/* Link di dalam dropdown */
+.navbar ul ul li a {
+    font-weight: normal;
+}
+
+/* Efek hover di dalam dropdown */
+.navbar ul ul li a:hover {
+    background-color: #FF1493; /* Warna hover pink cerah (Deep Pink) */
+}
+
+/* ===== BAGIAN PROFIL / ABOUT ME ===== */
+#about-section {
+    padding: 40px 20px;
+    margin-top: 50px;
+    clear: both;
+    border-top: 2px solid #FFEFF2; /* Garis pemisah pink lembut */
+}
+#about-section h2 {
+    text-align: center;
+    color: #C71585;
+}
+#about-section img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    margin: 20px auto;
+    border-radius: 50%; /* Foto bulat */
+    border: 5px solid #FFC0CB; /* Border warna pink */
+    object-fit: cover;
+}
